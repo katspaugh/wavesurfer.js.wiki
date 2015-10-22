@@ -10,6 +10,7 @@ This is an (incomplete) alphabetic list of projects that use wavesurfer.js. If y
 | [videojs-record](https://github.com/collab-project/videojs-record) | Video.js plugin for recording audio/video/image files. |
 | [videojs-wavesurfer](https://github.com/collab-project/videojs-wavesurfer) | Video.js plugin that adds a navigable waveform for audio and video files. |
 | [waveform-playlist](https://github.com/naomiaro/waveform-playlist) | Waveform playlist editor with cues and fade effects |
+| [fiveLoadSub](https://wilsonlmh.github.io/fiveLoadSub/) | HTML5/Javascript based, incredibly-easy subtitling software |
 
 ### Commercial
 
