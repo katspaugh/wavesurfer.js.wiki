@@ -12,6 +12,7 @@ This is an (incomplete) alphabetic list of projects that use wavesurfer.js. If y
 | [waveform-playlist](https://github.com/naomiaro/waveform-playlist) | Waveform playlist editor with cues and fade effects |
 | [fiveLoadSub](https://wilsonlmh.github.io/fiveLoadSub/) | HTML5/Javascript based, incredibly-easy subtitling software |
 | [WaveSurfer-WP](https://wordpress.org/plugins/wavesurfer-wp/) | A WordPress plugin for wavesurfer.js |
+| [μsic](https://usic.space/) | A tool for learning songs by ear. You can slow down youtube audio without change pitch, and add section annotations. |
 
 ### Commercial
 
@@ -21,4 +22,3 @@ This is an (incomplete) alphabetic list of projects that use wavesurfer.js. If y
 | [The ASU Oral History Project](http://gaialab.asu.edu/OHP/) | «... lets registered users create compilations, upload oral history files (in .mp3 format) and create metadata and transcriptions for them, so that the public can access the files» |
 | [Broadcast Composers](http://www.broadcastcomposers.com/mezzo/search/?query=&searchOptions=genreWmCinematic) | Broadcast Composers Music Library |
 | [Felt Music](http://feltmusic.com/production-music) | A British music production company |
-| [μsic](https://usic.space/) | A tool for learning songs by ear. You can slow down youtube audio without change pitch, and add section annotations. |
